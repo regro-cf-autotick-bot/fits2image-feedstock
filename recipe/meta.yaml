@@ -1,13 +1,13 @@
 {% set name = "fits2image" %}
-{% set version = "0.4.10" %}
+{% set version = "1.1.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/fits2image-{{ version }}.tar.gz
-  sha256: 6b940ff4ac9a0f381e8a25cb8440723bfc85578f2671c50310d02e482eca06a1
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/fits2image-{{ version }}.tar.gz
+  sha256: 2f19d8cfceb16c62ee94b535b19679967c5ede792eeafe3eeec6a02c8d2407d0
 
 build:
   noarch: python
